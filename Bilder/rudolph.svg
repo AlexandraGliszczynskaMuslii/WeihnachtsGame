@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title">
+  <title id="title">Rudolph, stilisiertes Rentier</title>
+  <!-- Geweih: schlanke, natürliche Silhouette -->
+  <g fill="none" stroke="#49382f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M59 65 47 44 30 35M47 44l-1-25M49 47 29 49M121 65l12-21 17-9m-17 9 1-25m-3 28 20 2"/>
+  </g>
+  <!-- Ohren -->
+  <path d="M57 69 29 54c-7-4-14 2-10 10l21 26 21-7Zm66 0 28-15c7-4 14 2 10 10l-21 26-21-7Z" fill="#76503a" stroke="#49382f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m42 68-13-7 14 17Zm96 0 13-7-14 17Z" fill="#b98270"/>
+  <!-- Kopf und Stirnzeichnung -->
+  <path d="M90 45c-27 0-47 20-47 51 0 29 17 55 47 67 30-12 47-38 47-67 0-31-20-51-47-51Z" fill="#80583e" stroke="#49382f" stroke-width="4"/>
+  <path d="M90 51c-8 13-12 27-12 42 0 10 4 19 12 25 8-6 12-15 12-25 0-15-4-29-12-42Z" fill="#b18a67" opacity=".9"/>
+  <!-- Augen: ruhiger, natürlicher Ausdruck -->
+  <path d="M61 91c5-5 12-6 18-2m22 0c6-4 13-3 18 2" fill="none" stroke="#49382f" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="70" cy="96" rx="3.5" ry="5" fill="#211d1a"/>
+  <ellipse cx="110" cy="96" rx="3.5" ry="5" fill="#211d1a"/>
+  <!-- Schnauze -->
+  <path d="M64 113c6-10 15-15 26-15s20 5 26 15c3 6 0 15-6 20-6 5-13 7-20 7s-14-2-20-7c-6-5-9-14-6-20Z" fill="#d8c4a7"/>
+  <path d="M80 112c0-5 4-8 10-8s10 3 10 8c0 5-4 7-10 7s-10-2-10-7Z" fill="#4b3027"/>
+  <path d="M90 120v9m0 0c-4 5-10 6-15 2m15-2c4 5 10 6 15 2" fill="none" stroke="#49382f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Dunkelgrüner Wollschal -->
+  <path d="M49 145c24 11 58 11 82 0l-3 13c-24 11-52 11-76 0Z" fill="#33483d" stroke="#26382f" stroke-width="3"/>
+  <path d="m110 156 19 2-4 18-19-4Z" fill="#33483d" stroke="#26382f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m109 161 13 2m-14 4 12 2" stroke="#b7a276" stroke-width="2"/>
+</svg>

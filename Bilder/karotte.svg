@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Stilisierte Karotte</title>
+  <!-- Blattgrün -->
+  <g fill="none" stroke="#40573a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 30C39 19 40 10 44 6c7 4 11 12 10 22C57 16 66 9 72 10c2 8-3 16-14 23 10-6 21-5 25 0-5 8-16 11-30 7"/>
+  </g>
+  <path d="M48 30c7-4 14-6 22-5" fill="none" stroke="#82926a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Karottenwurzel -->
+  <path d="M24 34c15-12 37-13 52-2 7 5 8 11 4 18L51 91c-3 6-8 6-11 0L17 52c-5-8-1-14 7-18Z" fill="#d9782e" stroke="#8e4c27" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Lichtseite -->
+  <path d="M29 39c8-5 17-8 25-8" fill="none" stroke="#f0a05b" stroke-width="4" stroke-linecap="round"/>
+  <!-- feine natürliche Rillen -->
+  <g fill="none" stroke="#a95a29" stroke-width="2.5" stroke-linecap="round" opacity=".85">
+    <path d="m30 53 12 3m6 8 10 3m5 8 7 2"/>
+  </g>
+  <path d="M46 83 42 90" stroke="#f0a05b" stroke-width="2" stroke-linecap="round"/>
+</svg>
