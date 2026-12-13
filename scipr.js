@@ -1,5 +1,29 @@
 let game = document.getElementById("game");
 let player = document.getElementById("player");
+let screen1 = document.getElementById("screen1");
+let startButton = document.getElementById("startButton");
+let musicButton = document.getElementById("musicButton");
+let bgMusic = document.getElementById("bgMusic");
+
+/****************************Einführung************************************ */
+
+let musicOn = true;
+let spawnTimer;
+
+startButton.addEventListener("click", spielStarten);
+
+function spielStarten() {
+    screen1.style.display = "none";
+    game.style.display = "block";
+
+    if (musicOn) {
+        bgMusic.play();
+    }
+
+    spawnTimer = setInterval(spawnItem, 1000);
+}
+
+/*********************************Game*************************************** */
 
 // Rudolph zuerst mittig platzieren
 player.style.left =
