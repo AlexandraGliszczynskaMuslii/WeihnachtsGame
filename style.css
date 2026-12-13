@@ -2,7 +2,7 @@ body {
     margin: 0;
     display: flex;
     justify-content: center;
-    background: #222;
+    background: rgb(65, 30, 30);
 }
 
 /***************************Einleitung************************************/
@@ -13,18 +13,14 @@ body {
     display: grid;
     place-items: center;
     padding: 20px;
-    background:
-        radial-gradient(circle at 15% 20%, #ffffff55 0 3px, transparent 4px),
-        radial-gradient(circle at 80% 30%, #ffffff66 0 4px, transparent 5px),
-        linear-gradient(160deg, #123c35, #24715b);
     color: #fff8e8;
     font-family: Arial, sans-serif;
 }
 
 .intro-card {
     width: min(85%, 320px);
-    box-sizing: border-box;
     padding: 20px 18px;
+    box-sizing: border-box;
     text-align: center;
     border: 3px solid #f3d58a;
     border-radius: 28px;
@@ -34,13 +30,19 @@ body {
 }
 
 .reindeer-icon {
-    font-size: 58px;
+    width: 65px;
+    height: 65px;
 }
 
 .intro-card h1 {
     color: #bd3434;
-    font-size: 30px;
+    font-size: 19px;
     margin: 8px 0;
+}
+
+.intro-card h2 {
+    font-size: 17px;
+
 }
 
 .subtitle {
@@ -60,7 +62,7 @@ body {
     border-radius: 999px;
     background: #bd3434;
     color: white;
-    font-size: 18px;
+    font-size: 13px;
     font-weight: bold;
     cursor: pointer;
     box-shadow: 0 5px 0 #812323;
@@ -90,7 +92,6 @@ body {
     max-width: 500px;
     height: 100vh;
     overflow: hidden;
-    background: rgb(65, 30, 30);
     touch-action: none;
 }
 
@@ -100,7 +101,7 @@ body {
     height: 200px;
     bottom: 20px;
     left: 0;
-    z-index: 5;
+    z-index: 0;
     object-fit: contain;
     pointer-events: none;
 }
@@ -113,15 +114,15 @@ body {
     pointer-events: none;
 }
 
-#snow {
+.snow {
     position: absolute;
     inset: 0;
     overflow: hidden;
     pointer-events: none;
-    z-index: 4;
+    z-index: -1;
 }
 
-#snow span {
+.snow span {
     position: absolute;
     top: -30px;
     color: white;
@@ -130,20 +131,72 @@ body {
     animation: snowFall 8s linear infinite;
 }
 
-#snow span:nth-child(1)  { left: 5%;  animation-delay: 0s; }
-#snow span:nth-child(2)  { left: 15%; animation-delay: -2s; }
-#snow span:nth-child(3)  { left: 25%; animation-delay: -4s; }
-#snow span:nth-child(4)  { left: 35%; animation-delay: -6s; }
-#snow span:nth-child(5)  { left: 45%; animation-delay: -1s; }
-#snow span:nth-child(6)  { left: 55%; animation-delay: -3s; }
-#snow span:nth-child(7)  { left: 65%; animation-delay: -5s; }
-#snow span:nth-child(8)  { left: 75%; animation-delay: -7s; }
-#snow span:nth-child(9)  { left: 85%; animation-delay: -2s; }
-#snow span:nth-child(10) { left: 95%; animation-delay: -4s; }
-#snow span:nth-child(11) { left: 30%; animation-delay: -5s; }
-#snow span:nth-child(12) { left: 70%; animation-delay: -1s; }
+.snow span:nth-child(1) {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.snow span:nth-child(2) {
+    left: 15%;
+    animation-delay: -2s;
+}
+
+.snow span:nth-child(3) {
+    left: 25%;
+    animation-delay: -4s;
+}
+
+.snow span:nth-child(4) {
+    left: 35%;
+    animation-delay: -6s;
+}
+
+.snow span:nth-child(5) {
+    left: 45%;
+    animation-delay: -1s;
+}
+
+.snow span:nth-child(6) {
+    left: 55%;
+    animation-delay: -3s;
+}
+
+.snow span:nth-child(7) {
+    left: 65%;
+    animation-delay: -5s;
+}
+
+.snow span:nth-child(8) {
+    left: 75%;
+    animation-delay: -7s;
+}
+
+.snow span:nth-child(9) {
+    left: 85%;
+    animation-delay: -2s;
+}
+
+.snow span:nth-child(10) {
+    left: 95%;
+    animation-delay: -4s;
+}
+
+.snow span:nth-child(11) {
+    left: 30%;
+    animation-delay: -5s;
+}
+
+.snow span:nth-child(12) {
+    left: 70%;
+    animation-delay: -1s;
+}
 
 @keyframes snowFall {
-    from { transform: translateY(0); }
-    to   { transform: translateY(105vh); }
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(105vh);
+    }
 }
