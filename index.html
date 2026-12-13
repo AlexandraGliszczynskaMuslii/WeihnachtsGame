@@ -11,19 +11,26 @@
 
 <body>
 
-    <!--<div id="screen1">
-        <h1>Weihnachts Game</h1>
-        <h2>Die Regeln:</h2>
-        <ul>
-            <li>Bewege Rudolph mit dem Finger.</li>
-            <li>Fange die fallenden Karotten.</li>
-            <li>Jede Karotte bringt einen Punkt.</li>
-        </ul>
+    <div id="screen1">
+        <button id="musicButton" aria-label="Musik ausschalten">🔊</button>
 
-        <div onclick="spielStartem()">Spiel starten</div>
-    </div>-->
+        <section class="intro-card">
+            <img class="reindeer-icon" src="./Bilder/rudolph.svg">
+            <h1>Rudolphs Weihnachtsmission</h1>
+            <p class="subtitle">Hilf Rudolph, die Karotten zu fangen!</p>
 
-    <div id="game">
+            <h2>So funktioniert’s</h2>
+            <ul>
+                <li>Bewege Rudolph mit dem Finger.</li>
+                <li>Fange die fallenden Karotten. (es gibt auch Special Karotten)</li>
+                <li>Für jede Karotte gibt es einen Punkt.</li>
+            </ul>
+
+            <button id="startButton">Spiel starten</button>
+        </section>
+    </div>
+
+    <div id="game" style="display: none;">
         <img id="player" src="./Bilder/rudolph.svg" alt="rudolph">
 
         <div id="snow" aria-hidden="true">
