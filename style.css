@@ -5,6 +5,85 @@ body {
     background: #222;
 }
 
+/***************************Einleitung************************************/
+#screen1 {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background:
+        radial-gradient(circle at 15% 20%, #ffffff55 0 3px, transparent 4px),
+        radial-gradient(circle at 80% 30%, #ffffff66 0 4px, transparent 5px),
+        linear-gradient(160deg, #123c35, #24715b);
+    color: #fff8e8;
+    font-family: Arial, sans-serif;
+}
+
+.intro-card {
+    width: min(100%, 360px);
+    box-sizing: border-box;
+    padding: 28px 24px;
+    text-align: center;
+    border: 3px solid #f3d58a;
+    border-radius: 28px;
+    background: #fff8e8;
+    color: #263c32;
+    box-shadow: 0 12px 35px #071f1c88;
+}
+
+.reindeer-icon {
+    font-size: 58px;
+}
+
+.intro-card h1 {
+    color: #bd3434;
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.subtitle {
+    color: #537060;
+}
+
+.intro-card ul {
+    text-align: left;
+    line-height: 1.8;
+    padding-left: 24px;
+}
+
+#startButton {
+    margin-top: 12px;
+    padding: 15px 28px;
+    border: 0;
+    border-radius: 999px;
+    background: #bd3434;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #812323;
+}
+
+#startButton:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #812323;
+}
+
+#musicButton {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    border: 2px solid #f3d58a;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/*********************************Game****************************************/
 #game {
     position: relative;
     width: 100vw;
@@ -21,14 +100,15 @@ body {
     height: 200px;
     bottom: 20px;
     left: 0;
+    z-index: 5;
     object-fit: contain;
     pointer-events: none;
 }
 
 .item {
     position: absolute;
-    width: 120px;
-    height: 120px;
+    width: 70px;
+    height: 70px;
     object-fit: contain;
     pointer-events: none;
 }
@@ -38,7 +118,7 @@ body {
     inset: 0;
     overflow: hidden;
     pointer-events: none;
-    z-index: 5;
+    z-index: 4;
 }
 
 #snow span {
