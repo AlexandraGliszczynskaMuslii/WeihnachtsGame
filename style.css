@@ -22,9 +22,9 @@ body {
 }
 
 .intro-card {
-    width: min(100%, 360px);
+    width: min(85%, 320px);
     box-sizing: border-box;
-    padding: 28px 24px;
+    padding: 20px 18px;
     text-align: center;
     border: 3px solid #f3d58a;
     border-radius: 28px;
