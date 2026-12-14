@@ -1,8 +1,13 @@
+@font-face {
+    font-family: "Meine Schrift";
+    src: url('./font/Bazinga-Regular.otf') format("truetype");
+}
+
 body {
     margin: 0;
     display: flex;
     justify-content: center;
-    background: rgb(65, 30, 30);
+    font-family: "Meine Schrift";
 }
 
 /***************************Einleitung************************************/
@@ -14,7 +19,48 @@ body {
     place-items: center;
     padding: 20px;
     color: #fff8e8;
-    font-family: Arial, sans-serif;
+    background: rgb(65, 30, 30);
+}
+
+#counter {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 12px;
+    border: 2px solid #f3d58a;
+    border-radius: 12px;
+    background-color: #fff3d6;
+    color: #49352a;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#counterKarotte {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+#lives {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 20;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 6px 10px;
+    border: 2px solid #f3d58a;
+    border-radius: 12px;
+    background-color: #fff3d6;
 }
 
 .intro-card {
@@ -42,7 +88,6 @@ body {
 
 .intro-card h2 {
     font-size: 17px;
-
 }
 
 .subtitle {
@@ -75,12 +120,12 @@ body {
 
 #musicButton {
     position: absolute;
-    top: 18px;
-    right: 18px;
+    top: 180px;
+    right: 60px;
     border: 2px solid #f3d58a;
     border-radius: 50%;
-    width: 48px;
-    height: 48px;
+    width: 45px;
+    height: 45px;
     font-size: 23px;
     cursor: pointer;
 }
@@ -93,6 +138,24 @@ body {
     height: 100vh;
     overflow: hidden;
     touch-action: none;
+    background-image: url('./Bilder/hintergrundBild.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#lives {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 5;
+    display: flex;
+    gap: 5px;
+}
+
+#lives img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
 }
 
 #player {
@@ -101,7 +164,7 @@ body {
     height: 200px;
     bottom: 20px;
     left: 0;
-    z-index: 0;
+    z-index: 10;
     object-fit: contain;
     pointer-events: none;
 }
@@ -114,7 +177,7 @@ body {
     pointer-events: none;
 }
 
-.snow {
+#snow {
     position: absolute;
     inset: 0;
     overflow: hidden;
@@ -122,7 +185,7 @@ body {
     z-index: -1;
 }
 
-.snow span {
+#snow span {
     position: absolute;
     top: -30px;
     color: white;
@@ -131,62 +194,62 @@ body {
     animation: snowFall 8s linear infinite;
 }
 
-.snow span:nth-child(1) {
+#snow span:nth-child(1) {
     left: 5%;
     animation-delay: 0s;
 }
 
-.snow span:nth-child(2) {
+#snow span:nth-child(2) {
     left: 15%;
     animation-delay: -2s;
 }
 
-.snow span:nth-child(3) {
+#snow span:nth-child(3) {
     left: 25%;
     animation-delay: -4s;
 }
 
-.snow span:nth-child(4) {
+#snow span:nth-child(4) {
     left: 35%;
     animation-delay: -6s;
 }
 
-.snow span:nth-child(5) {
+#snow span:nth-child(5) {
     left: 45%;
     animation-delay: -1s;
 }
 
-.snow span:nth-child(6) {
+#snow span:nth-child(6) {
     left: 55%;
     animation-delay: -3s;
 }
 
-.snow span:nth-child(7) {
+#snow span:nth-child(7) {
     left: 65%;
     animation-delay: -5s;
 }
 
-.snow span:nth-child(8) {
+#snow span:nth-child(8) {
     left: 75%;
     animation-delay: -7s;
 }
 
-.snow span:nth-child(9) {
+#snow span:nth-child(9) {
     left: 85%;
     animation-delay: -2s;
 }
 
-.snow span:nth-child(10) {
+#snow span:nth-child(10) {
     left: 95%;
     animation-delay: -4s;
 }
 
-.snow span:nth-child(11) {
+#snow span:nth-child(11) {
     left: 30%;
     animation-delay: -5s;
 }
 
-.snow span:nth-child(12) {
+#snow span:nth-child(12) {
     left: 70%;
     animation-delay: -1s;
 }
@@ -199,4 +262,66 @@ body {
     to {
         transform: translateY(105vh);
     }
+}
+
+#screen2 {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    padding: 24px;
+    box-sizing: border-box;
+    text-align: center;
+
+    background: rgb(65, 30, 30);
+}
+
+#meldung {
+    background: #fff5df;
+    width: min(100%, 320px);
+    box-sizing: border-box;
+    padding: 22px 22px;
+    border-radius: 12px;
+}
+
+#screen2 #gameOver {
+    color: #b83232;
+    font-size: 36px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+#screen2 p {
+    margin: 0;
+    color: #49352a;
+    font-size: 18px;
+}
+
+#screen2 p {
+    margin-top: -16px;
+    padding-top: 8px;
+    padding-bottom: 20px;
+}
+
+#newPlayButton {
+    padding: 14px 24px;
+    border: 2px solid #f3d58a;
+    border-radius: 999px;
+    background: #bd3434;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #812323;
+}
+
+#newPlayButton:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #812323;
 }
