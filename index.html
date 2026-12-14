@@ -11,16 +11,20 @@
 
 <body>
 
+    <audio id="bgMusic" loop preload="auto">
+        <source src="./Audio/backgroundMusic.mp3" type="audio/mpeg">
+    </audio>
+
     <div id="screen1">
-        <div class="snow" aria-hidden="true">
+        <div id="snow" aria-hidden="true">
             <span>❄</span><span>❄</span><span>❄</span><span>❄</span>
             <span>❄</span><span>❄</span><span>❄</span><span>❄</span>
             <span>❄</span><span>❄</span><span>❄</span><span>❄</span>
         </div>
-        <button id="musicButton" aria-label="Musik ausschalten">🔊</button>
 
         <section class="intro-card">
             <img class="reindeer-icon" src="./Bilder/rudolph.svg">
+            <button id="musicButton" aria-label="Musik ausschalten">🔇</button>
             <h1>Rudolphs Weihnachtsmission</h1>
             <p class="subtitle">Hilf Rudolph, die Karotten zu fangen!</p>
 
@@ -31,19 +35,30 @@
                 <li>Für jede Karotte gibt es einen Punkt.</li>
             </ul>
 
-            <button id="startButton">Spiel starten</button>
+            <button id="startButton" onclick="spielStarten()">Spiel starten</button>
         </section>
     </div>
 
     <div id="game" style="display: none;">
-        <img id="player" src="./Bilder/rudolph.svg" alt="rudolph">
+        <div id="counter"></div>
+        <div id="lives"></div>
+        <img id="player" src="./Bilder/rudolph.svg" alt="Rudolph">
+    </div>
 
-        <div class="snow" aria-hidden="true">
+    <div id="screen2" style="display: none;">
+        <div id="snow" aria-hidden="true">
             <span>❄</span><span>❄</span><span>❄</span><span>❄</span>
             <span>❄</span><span>❄</span><span>❄</span><span>❄</span>
             <span>❄</span><span>❄</span><span>❄</span><span>❄</span>
         </div>
+        <div id="meldung">
+            <div id="gameOver">GAME OVER!</div>
+            <p>Rudolph hat keine Leben mehr..</p>
+            <p id="finalScore"></p>
+            <div id="newPlayButton" onclick="erneutSpielen()">Nochmal spielen</div>
+        </div>
     </div>
+
 
 </body>
 
