@@ -120,7 +120,7 @@ body {
 
 #musicButton {
     position: absolute;
-    top: 180px;
+    top: 200px;
     right: 60px;
     border: 2px solid #f3d58a;
     border-radius: 50%;
@@ -133,6 +133,7 @@ body {
 /*********************************Game****************************************/
 #game {
     position: relative;
+    isolation: isolate;
     width: 100vw;
     max-width: 500px;
     height: 100vh;
@@ -175,6 +176,7 @@ body {
     height: 70px;
     object-fit: contain;
     pointer-events: none;
+    z-index: 10;
 }
 
 #snow {
@@ -324,4 +326,53 @@ body {
 #newPlayButton:active {
     transform: translateY(3px);
     box-shadow: 0 2px 0 #812323;
+}
+
+@keyframes bonusText {
+    from {
+        transform: scale(0.5);
+        opacity: 1;
+    }
+
+    to {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+.bonusText {
+    position: absolute;
+    color: gold;
+    font-size: 32px;
+    font-weight: bold;
+    animation: bonusText 0.8s;
+    pointer-events: none;
+}
+
+.grosseKarotte {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 50;
+    animation: karotteErscheint 3s forwards;
+}
+
+@keyframes karotteErscheint {
+    0% {
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    70% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
 }
