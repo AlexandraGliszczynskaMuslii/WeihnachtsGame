@@ -11,9 +11,7 @@
 
 <body>
 
-    <audio id="bgMusic" loop preload="auto">
-        <source src="./Audio/backgroundMusic.mp3" type="audio/mpeg">
-    </audio>
+    <audio id="bgMusic" src="./Audio/backgroundMusic.mp3" preload="auto"></audio>
 
     <div id="screen1">
         <div id="snow" aria-hidden="true">
@@ -24,7 +22,7 @@
 
         <section class="intro-card">
             <img class="reindeer-icon" src="./Bilder/rudolph.svg">
-            <button id="musicButton" aria-label="Musik ausschalten">🔇</button>
+            <button id="musicButton" aria-label="Musik ausschalten" onclick="musikUmschalten()">🔇</button>
             <h1>Rudolphs Weihnachtsmission</h1>
             <p class="subtitle">Hilf Rudolph, die Karotten zu fangen!</p>
 
@@ -43,6 +41,8 @@
         <div id="counter"></div>
         <div id="lives"></div>
         <img id="player" src="./Bilder/rudolph.svg" alt="Rudolph">
+        <audio id="clickAudioGefangen" src="Audio/clickAudio.mp3"></audio>
+        <audio id="clickAudioVerpasst" src="Audio/verpasstSound.mp3"></audio>
     </div>
 
     <div id="screen2" style="display: none;">
