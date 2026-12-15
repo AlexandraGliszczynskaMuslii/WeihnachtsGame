@@ -115,7 +115,7 @@ function moveItem(item, specialKarotte) {
         if (counter >= 110) {
             speed = 24;
         } else if (counter >= 90) {
-            speed = 16;
+            speed = 18;
         } else if (counter >= 70) {
             speed = 14;
         } else if (counter >= 50) {
