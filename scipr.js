@@ -55,7 +55,7 @@ function grosseKarotteErstellen() {
             Math.random() * (game.offsetWidth - 180) + "px";
 
         karotte.style.top =
-            Math.random() * (game.offsetHeight - 200) + 80 + "px";
+        	Math.random() * 190 + 10 + "px";
 
         game.appendChild(karotte);
 
@@ -113,7 +113,7 @@ function moveItem(item, specialKarotte) {
 
     const interval = setInterval(() => {
         if (counter >= 110) {
-            speed = 18;
+            speed = 24;
         } else if (counter >= 90) {
             speed = 16;
         } else if (counter >= 70) {
