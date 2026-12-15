@@ -120,8 +120,8 @@ body {
 
 #musicButton {
     position: absolute;
-    top: 200px;
-    right: 60px;
+    top: 25vh;
+    right: 10vh;
     border: 2px solid #f3d58a;
     border-radius: 50%;
     width: 45px;
