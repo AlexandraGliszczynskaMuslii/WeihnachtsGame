@@ -161,8 +161,8 @@ body {
 
 #player {
     position: absolute;
-    width: 150px;
-    height: 150px;
+    width: 100px;
+    height: 100px;
     bottom: 20px;
     left: 0;
     z-index: 10;
